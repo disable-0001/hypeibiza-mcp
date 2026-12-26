@@ -192,6 +192,7 @@ for product in call("search_sneakers", query="new balance 530", size="42"):
 - [Today's price drops](https://hypeibiza.com/deals)
 - [Chrome extension](https://hypeibiza.com/en/extension): the same comparison on the page of a shop
 - [Open CSV data on sneaker prices in Europe](https://github.com/disable-0001/sneaker-price-data) (CC BY 4.0)
+- [Sneaker size charts of 15 brands](https://github.com/disable-0001/sneaker-size-charts) as CSV and JSON (CC BY 4.0)
 - Questions: hello@hypeibiza.com
 
 ## License
