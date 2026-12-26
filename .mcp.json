@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hypeibiza": { "type": "http", "url": "https://hypeibiza.com/mcp" }
+  }
+}

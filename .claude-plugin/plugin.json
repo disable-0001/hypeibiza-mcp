@@ -1,0 +1,23 @@
+{
+  "name": "hypeibiza",
+  "version": "1.0.0",
+  "description": "Find which shops in Europe have a sneaker in your size and what it costs. Uses the free HYPEIBIZA MCP server; no key and no account.",
+  "author": {
+    "name": "HYPEIBIZA",
+    "email": "hello@hypeibiza.com",
+    "url": "https://hypeibiza.com/en"
+  },
+  "homepage": "https://hypeibiza.com/en/mcp",
+  "repository": "https://github.com/disable-0001/hypeibiza-mcp",
+  "license": "MIT",
+  "keywords": [
+    "sneakers",
+    "price comparison",
+    "shopping",
+    "sizes",
+    "deals",
+    "europe",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://hypeibiza.com/en/privacy"
+}

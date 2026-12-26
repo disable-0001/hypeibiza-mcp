@@ -1,0 +1,13 @@
+{
+  "name": "hypeibiza",
+  "owner": { "name": "HYPEIBIZA", "email": "hello@hypeibiza.com" },
+  "metadata": { "description": "Sneaker prices, sizes and stock at shops in Europe, inside your assistant." },
+  "plugins": [
+    {
+      "name": "hypeibiza",
+      "source": "./",
+      "description": "Find which shops in Europe have a sneaker in your size and what it costs. Uses the free HYPEIBIZA MCP server; no key and no account.",
+      "category": "shopping"
+    }
+  ]
+}

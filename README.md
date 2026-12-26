@@ -17,7 +17,7 @@ Claude, ChatGPT, Cursor and other AI clients use it to answer questions such as:
 | Registry name | `com.hypeibiza/offers` in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=hypeibiza) |
 | Page with pictures and a video | https://hypeibiza.com/en/mcp |
 
-HYPEIBIZA hosts the server. You do not install or run code. This repository holds the documentation and the `server.json` of the registry entry.
+HYPEIBIZA hosts the server. You do not install or run code. This repository holds the documentation, the `server.json` of the registry entry, a plugin for Claude Code, an extension for Gemini CLI and the skill [`sneaker-price-check`](skills/sneaker-price-check/SKILL.md).
 
 ## Add the server
 
@@ -28,6 +28,24 @@ Or open Settings, Connectors, "Add custom connector" and paste `https://hypeibiz
 
 ```sh
 claude mcp add --transport http hypeibiza https://hypeibiza.com/mcp
+```
+
+Or install the plugin of this repository. It adds the server and a skill that tells Claude how to compare shops for one size:
+
+```sh
+/plugin install hypeibiza --marketplace disable-0001/hypeibiza-mcp
+```
+
+**Gemini CLI**
+
+```sh
+gemini extensions install https://github.com/disable-0001/hypeibiza-mcp
+```
+
+**The skill alone**, for other agents that read `SKILL.md` files:
+
+```sh
+npx skills add disable-0001/hypeibiza-mcp
 ```
 
 **ChatGPT.** Open the [HYPEIBIZA listing](https://chatgpt.com/plugins/plugin_asdk_app_6ae874c2084481919a1364a8315add86) and add it.

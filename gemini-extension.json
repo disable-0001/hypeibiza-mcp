@@ -1,0 +1,9 @@
+{
+  "name": "hypeibiza-mcp",
+  "version": "1.0.0",
+  "description": "Find which shops in Europe have a sneaker in your size and what it costs. Free MCP server; no key and no account.",
+  "contextFileName": "skills/sneaker-price-check/SKILL.md",
+  "mcpServers": {
+    "hypeibiza": { "httpUrl": "https://hypeibiza.com/mcp" }
+  }
+}
